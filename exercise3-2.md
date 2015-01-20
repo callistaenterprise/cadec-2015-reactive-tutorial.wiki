@@ -28,23 +28,32 @@ Koperia och klistra in nedanstående kod-snippet i din klass, längst ner försl
         final DeferredResult<ResponseEntity<String>> deferredResult = new DeferredResult<>();
         
         // Setup an observable, i.e. declare the processing
-        ?? <State> observable = ??
-            .just(new State())
-            .flatMap(??)
-            .flatMap(??)
-            .flatMap(state -> {
-            
-                if(
-         util.response2LibraryActionResult(state.getLastResponse()).getActionResult().equals(RESULT_AVAILABLE)) {
+        ?? <State> observable =
+
+            // Run Check Customer and Check Book in parallel
+            Observable.from(Arrays.asList(
+                new Request( ?? ),
+                new Request( ??)))
+            .flatMap(request -> util.execute(request))
+            .buffer(2)
+
+            // Run either Borrow Book or Reserve Book
+            .flatMap(results -> {
+                State state = new State();
+                if (util.isBookStatus(results, RESULT_AVAILABLE)) {
                     state.setAction(RESULT_BORROWED);
-                    return ?? ;
+                    return util.execute( ?? );
                 } else {
                     state.setAction(RESULT_RESERVED);
-                    return ?? ;
+                    return util.execute( ?? );
                 }
             })
-            .flatMap(??);
-            
+
+            // Wrap up with the final Confirm step
+            .flatMap(state -> util.execute( ??));
+
+        // Subscribe to the observable, i.e. start the processing
+
         // Subscribe to the observable, i.e. start the processing
         ?? subscription = observable.subscribe(
             state -> {
