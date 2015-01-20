@@ -52,7 +52,7 @@ Var tredje sekund får man en uppdatering över bl a sända och mottagna paket p
 [[img/nettworktraffic.png]]    
 
 ## Eclipse
-Vi kommer att använda Eclipse för all kodning. Ett workspace är förberett med två importerade projekt, dels exerciseprojektet och dels service-provider projektet.
+Vi kommer att använda Eclipse för all kodning. Ett workspace är förberett med två importerade projekt, dels exercise projektet och dels service-provider projektet.
 [[img/eclipse.png]]
 
 
