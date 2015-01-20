@@ -86,11 +86,17 @@ Nu kan du se att det sker anrop över nätverket för den last vi genererat!
 ### 4.4 Öka lasten stegvis och verifiera
 Öka lasten stegvis, dvs ändra sista parametern. Verfiera efter varje ökning att det ser stabilt ut. Kika också på hur nätverkstrafiken ökar.
   
-Ändra sista parametern (tps) i följande steg: **20, 50, 60** dvs kör kommando enligt:
+Ändra sista parametern (tps) i följande steg: **20, 50** dvs kör kommando enligt:
 
     curl "http://localhost:9100/load?test=2&minMs=3000&maxMs=6000&tps=20"
 
-### 4.5 Verifiera sista ökningen
+### 4.5 Öka lasten för att gå över gränsen
+Nu kommer vi att öka lasten till vår router så att den inte klarar av detta. **Här är det vikigt att minska lasten (4.6) när felen börjar trilla in för att inte sänka den virtuella maskinen!** 
+  
+Ändra sista parametern (tps) till 60, dvs kör kommando enligt:
+
+    curl "http://localhost:9100/load?test=2&minMs=3000&maxMs=6000&tps=60"
+
 Nu skall vi ha gått över gränsen! De första tecken är att svarstiden börjar sticka iväg jämfört med bearbetningstiden. Antalet samtidiga anrop ökar också när vår routerkomponent inte klarar av att hantera alla anrop.
 Snart börjar också felen trilla in och det är dags att minska lasten.
 Nedanstående bild är ett exempel på hur detta kan se ut [[img/loadtest-2.png]]
@@ -103,7 +109,7 @@ Nedanstående bild är ett exempel på hur detta kan se ut [[img/loadtest-2.png]
 ### 4.7 Verifiera minskningen
 Vänta tills vår router har återhämtat sig innan du gör nästa steg!
 
-### 4.8 Öka svartiden
+### 4.8 Öka svartiden för att gå över gränsen
 Simulera en störning av svarstiden hos bakomliggande komponent genom att öka svarstiden, ändra minMS till 4000 och maxMs till 7000, återställ också lasten (tps) till 50 samtidiga anrop dvs kör följande kommando:
     
     curl "http://localhost:9100/load?test=2&minMs=4000&maxMs=7000&tps=50"
