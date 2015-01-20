@@ -4,7 +4,7 @@ Till denna tutorial finns det en VirtualBox image (www.virtualbox.org) där all 
 Gör följande:
 
 * Ladda ner och installera, vid behov, VirtualBox från [download](https://www.virtualbox.org/wiki/Downloads)
-* Ladda ner image som en ova-fil från följande adress: [cadec-2015-reactive-tutorial-box-M5.ova](https://www.dropbox.com/s/70o39hc9czu4lal/cadec-2015-reactive-tutorial-box-M5.ova?dl=0)
+* Ladda ner image som en ova-fil från följande adress: [cadec-2015-reactive-tutorial-box-M7.ova](https://www.dropbox.com/s/gamfw7m4fkvhiq6/cadec-2015-reactive-tutorial-box-M7.ova?dl=0)
 * Importera den virtuella maskinen med menyvalet `File -> Import Appliance`
  * **NOTE:** Under importen öka om möjligt antalet CPU'er till 4
 
