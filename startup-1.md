@@ -10,7 +10,7 @@ Gör följande:
 
 [[img/dev-box-0.png]]
 
-* Starta den virtuella maskinen och logga in med användare "**User**" och lösenordet "**nio4you**"
+* Starta den virtuella maskinen och logga in med användare "**user**" och lösenordet "**nio4you**"
 
 Något liknande följande desktop skall då visas:
 
