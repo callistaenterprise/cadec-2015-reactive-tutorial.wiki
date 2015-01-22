@@ -22,7 +22,7 @@ Verifiera din lösning genom att köra testerna som du gjorde först mot din blo
 
         curl -i "http://localhost:9080/router?qry=timeout"
 
-Loggutskrifter kan se något annorlunda ut men det skall fortfarande framgå att flödet fungerar som tänkt. Samt att fel och timeout loggas tydligt.
+Loggutskrifter kan se något annorlunda ut men det skall fortfarande framgå att flödet fungerar som tänkt. Samt att fel och timeout loggas tydligt. Om du inte startat om din service-provider efter förra lasttestet kommer svaret att levereras efter 3 till 7 sekunder, dvs de värden vi angav i våra lasttester!
 
 ## 2 Kör lasttester
 Nu är det dags att verifiera att lösningen tål en ökad last jämfört med föregående lasttest.
