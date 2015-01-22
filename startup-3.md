@@ -23,7 +23,7 @@ Tjänsten startas genom att ge följande kommando;
 Service provider projektet är nu deployat på en jetty-instans som lyssnar på port 8080.
 
 ### Happy day test
-Använd ett annat terminalfönster i Terminator (upp till höger) till och ge följande kommando:
+Använd ett annat terminalfönster i Terminator (upp till höger) och ge följande kommando:
 
     curl -i "http://localhost:8080/service?qry=3"
     
