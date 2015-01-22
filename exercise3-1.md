@@ -4,7 +4,7 @@
 Kod för denna finns under `exercises/src/min/java/.../exercise2`
 vi kommer att anropa den blockerande routing-slip komponenten, titta på svaret samt loggutskrifter.
 
-### 1 Starta projektet för blockerande routing-slip
+### 1 Starta projektet för blockerande routing-slip samt starta om service-providern
 **Glöm inte att kolla så att du har DEBUG påslaget för dina komponenter!**
 
 Kör följande kommandon:
@@ -13,6 +13,8 @@ Kör följande kommandon:
     ./gradlew bootRun
 
 Exercises projektet är nu deployat på en jetty-instans som lyssnar på port 9080.
+
+**Starta också om service-providern för att återgå till lägre svarstider (default)**
 
 ### 2 Happy day test 1
 Testa att låna en bok som finns inne. Detta åstadkomms genom att ange ett valfritt bookId (i det närmaste...använd inte titeln STORMEN :) ). customerId är i detta fallet vafritt, men använd gärna föreslaget värde!
