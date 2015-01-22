@@ -10,11 +10,27 @@ Gör följande:
 
 [[img/dev-box-0.png]]
 
+**Om du får problem liknande "VT-X" så kika lite längre ned för möjliga sätt att lösa detta**
+
 * Starta den virtuella maskinen och logga in med användare "**user**" och lösenordet "**nio4you**"
 
 Något liknande följande desktop skall då visas:
 
 [[img/dev-box-1.png]]
+
+
+## Problem med "VT-X"
+* Problemet finns beskrivet på [följande länk på VirtualBox](https://forums.virtualbox.org/viewtopic.php?p=108857) med förslag på lösning genom att ändra BIOS på din dator.
+
+* Även denna [länk till Microsoft beskriver en liknande lösning](https://social.technet.microsoft.com/forums/windows/en-US/12eacc32-0e24-475f-bf67-5ceddee58503/how-to-enable-intel-vtx-in-windows-8-).
+
+* Som ett sista förslag på åtgärd kan man prova att slå av "I/O APCI" i dev-boxe'ns settings enligt nedanstående bild.
+
+**OBS Då kör man enbart på en kärna vilket påverkar lasttesterna negativt"**
+
+[[img/dev-tx.png]]
+
+
 
 ## Nästa steg
 **[Bekanta dig med dev-box](startup-2)**
