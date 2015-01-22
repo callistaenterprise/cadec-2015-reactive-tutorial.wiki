@@ -7,7 +7,7 @@ Vi kommer att koda i `BookLoanController.java` och skriva om denna kod mha RxJav
 Övningen genomförs på samma sätt som tidigare genom att gå igenom ett antal steg. 
 
 ### 1 Använd presentationsmaterial
-Börja med att titta på presentationsmaterialet från [teorigenomgången](pdf/Theory-exercise-3.pdf). Sidorna 30 och 31 visar koden för en lösning baserad på RxJava.
+Börja med att titta på presentationsmaterialet från [teorigenomgången](pdf/Theory-exercise-3.pdf). Sidorna 27 till 29 visar koden för en lösning baserad på RxJava.
 
 ### 2 Använd halvt ifylld lösning
 Koperia och klistra in nedanstående kod-snippet i din klass, längst ner förslagsvis. 
