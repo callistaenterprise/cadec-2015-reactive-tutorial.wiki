@@ -2,7 +2,7 @@
 Verifiering av dev-box görs genom att bygga och använda den tjänst som kommer att agera back-end i våra övningar.
 
 ## Bygg projektet för tjänsten
-Använd ett av de fyra terminalfönstren i Terminator () och ge dessa två kommandon:
+Använd ett av de fyra terminalfönstren i Terminator (ner till höger) och ge dessa två kommandon:
 
     cd cadec-2015-reactive-tutorial/service-provider
     ./gradlew build
@@ -23,7 +23,7 @@ Tjänsten startas genom att ge följande kommando;
 Service provider projektet är nu deployat på en jetty-instans som lyssnar på port 8080.
 
 ### Happy day test
-Starta ett terminalfönster till och ge följande kommando:
+Använd ett annat terminalfönster i Terminator (upp till höger) till och ge följande kommando:
 
     curl -i "http://localhost:8080/service?qry=3"
     
