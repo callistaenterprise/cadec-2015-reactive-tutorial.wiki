@@ -2,7 +2,7 @@
 Verifiering av dev-box görs genom att bygga och använda den tjänst som kommer att agera back-end i våra övningar.
 
 ## Bygg projektet för tjänsten
-Starta ett terminalfönster och ge dessa två kommandon:
+Använd ett av de fyra terminalfönstren i Terminator () och ge dessa två kommandon:
 
     cd cadec-2015-reactive-tutorial/service-provider
     ./gradlew build
