@@ -86,7 +86,7 @@ Plocka bort "gammal" och redundant kod samt snygga till din lösning.
 ### 5 Kopiera från färdig lösning
 Använd nedanstående länk för att komma till en komplett lösning och klistra in i din klass om du inte får till det eller kommer i tidsnöd.
 
-[Komplett lösning finns här!](https://github.com/callistaenterprise/cadec-2015-reactive-tutorial/blob/solution2-rx/exercises/src/main/java/se/callista/cadec2015/tutorial/reactive/exercise2/BookLoanController.java)
+**[Komplett lösning finns här!](https://github.com/callistaenterprise/cadec-2015-reactive-tutorial/blob/solution2-rx/exercises/src/main/java/se/callista/cadec2015/tutorial/reactive/exercise2/BookLoanController.java)**
 
 ## Nästa steg
 **[Testa din lösning ](exercise3-3)**
