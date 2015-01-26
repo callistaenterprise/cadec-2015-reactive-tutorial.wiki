@@ -54,7 +54,7 @@ Ersätt alla ?? i koden med korrekt kod. Du kommer att behöva använda klassen 
 Plocka bort "gammal" och redundant kod samt snygga till din lösning.
 
 ### 5 Kopiera från färdig lösning
-Om du inte får till det eller inte hinner kan du klippa och [klistra från färdig lösning som finns här!](https://github.com/callistaenterprise/cadec-2015-reactive-tutorial/blob/solution1/exercises/src/main/java/se/callista/cadec2015/tutorial/reactive/exercise1/RouterController.java)
+Om du inte får till det eller inte hinner kan du klippa och **[klistra från färdig lösning som finns här!](https://github.com/callistaenterprise/cadec-2015-reactive-tutorial/blob/solution1/exercises/src/main/java/se/callista/cadec2015/tutorial/reactive/exercise1/RouterController.java)**
 
 ## Nästa steg
 **[Testa din lösning (manuella tester och lasttester)](exercise1-5)**
